@@ -1,0 +1,6 @@
+{
+  "name": "Greenfield University Registrar System",
+  "description": "A complete, fully functional Registrar Management System for managing students, courses, grades, transcripts, and diploma issuance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
